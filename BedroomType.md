@@ -7,8 +7,8 @@
 * count - bedroom count for the option  
 
 ##Types
-optionID | listOrder | name | visible | count
----------|-----------|------|---------|------
+bedroom_type_id | listOrder | name | visible | count
+----------------|-----------|------|---------|------
 0 | 0 | Any | TRUE | 0
 1 | 5 | 1 bedroom | TRUE | 1
 2 | 6 | 2 bedrooms | TRUE | 2
