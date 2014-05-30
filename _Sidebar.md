@@ -3,8 +3,8 @@
 * [Member]
 * [Favorites]
 * [Search Listings]
-* [Saved Searches]
-* [Listing Alerts]
+  * [Saved Searches]
+  * [Listing Alerts]
 * [Membership Purchases]
 * [Rental Application]
 
