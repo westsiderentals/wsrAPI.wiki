@@ -9,9 +9,9 @@
 ##Search Parameter Guidelines
 Bedrooms should be selected as "# bedrooms or more" instead of "# bedrooms".  
 The *count* parameter is used to determine which bedrooms types to pass.  
-Example 1: user selects "4 bedrooms or more"  
+###Example 1: user selects "4 bedrooms or more"  
 the bedroom types with a count of 4 or more should be passed "4,5,6,7"  
-Studio Example: the user selects "Studio or more"  
+###Studio Example: the user selects "Studio or more"  
 The Studio type should be selected along with all the types with a count above 0.  
 "8, 1, 2, 3, 4, 5, 6, 7, 16, 17"  
 The exception is that the other bedroom types with a count of 0 (single/loft/bachelor/shared) should not be included
