@@ -7,6 +7,7 @@
 
 ##Types
 parking_type_id | listOrder | name | visible
+----------------|-----------|------|--------
 0 | 0 | Any | TRUE
 1 | 1 | Parking included | TRUE
 2 | 2 | Parking available | TRUE
@@ -23,4 +24,5 @@ parking_type_id | listOrder | name | visible
 13 | 13 | Tandem Parking | TRUE
 14 | 14 | Stand Alone Garage | TRUE
 15 | 15 | Private Garage | TRUE
+
 
