@@ -7,11 +7,11 @@
 [Membership Purchases] |
 [Rental Application] |
 
-[Home]:https://bitbucket.org/gregjlee/wsr-api/wiki/Home
-[Listing]:https://bitbucket.org/gregjlee/wsr-api/wiki/listing
-[Member]:https://bitbucket.org/gregjlee/wsr-api/wiki/Member
-[Favorites]:https://bitbucket.org/gregjlee/wsr-api/wiki/Favorites
-[Saved Searches]:https://bitbucket.org/gregjlee/wsr-api/wiki/SavedSearch
-[Listing Alerts]:https://bitbucket.org/gregjlee/wsr-api/wiki/ListingAlerts
-[Membership Purchases]:https://bitbucket.org/gregjlee/wsr-api/wiki/MembershipPurchases
-[Rental Application]:https://bitbucket.org/gregjlee/wsr-api/wiki/RentalApplication
+[Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
+[Listing]:https://github.com/gregjlee/wsrAPI/wiki/listing
+[Member]:https://github.com/gregjlee/wsrAPI/wiki/Member
+[Favorites]:https://github.com/gregjlee/wsrAPI/wiki/Favorites
+[Saved Searches]:https://github.com/gregjlee/wsrAPI/wiki/SavedSearch
+[Listing Alerts]:https://github.com/gregjlee/wsrAPI/wiki/ListingAlerts
+[Membership Purchases]:https://github.com/gregjlee/wsrAPI/wiki/MembershipPurchases
+[Rental Application]:https://github.com/gregjlee/wsrAPI/wiki/RentalApplication
