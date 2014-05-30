@@ -8,17 +8,17 @@
   * [Membership Purchases]
   * [Rental Application]
 * Model  
-  *[Bathroom Types]
-  *[Bedroom Types]
-  *[Extension Types]
-  *[Flooring Types]
-  *[Furnish Types]
-  *[Landlord Types]
-  *[Lease Types]
-  *[Member Types]
-  *[Parking Types]
-  *[Unit Types]
-  *[Offices]
+  * [Bathroom Types]
+  * [Bedroom Types]
+  * [Extension Types]
+  * [Flooring Types]
+  * [Furnish Types]
+  * [Landlord Types]
+  * [Lease Types]
+  * [Member Types]
+  * [Parking Types]
+  * [Unit Types]
+  * [Offices]
 
 
 
