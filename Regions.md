@@ -3,7 +3,7 @@
 * region_id  
 * name  
 * altName - alternative name used by the site
-* visible - whether or not the option is visible on the site
+* visible - whether or not the option is displayed on the site
 * listOrder - the order the site displays the option  
 * googleName - the name used by google search to locate this region  
 
