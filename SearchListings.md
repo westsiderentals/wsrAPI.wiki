@@ -1,7 +1,8 @@
 #Search Listings
 search listing related methods
 ## Bedroom/Bathroom Parameter Guidelines
-The bedroom and bathroom parameters should be selected as "# or more bedrooms" not just "# bedrooms".  This is to maximize the results.  
+The bedroom and bathroom parameters should be selected as "# or more bedrooms" not just "# bedrooms".  This is to maximize the results.  see [Bedroom Guidelines] for details  
+[Bedroom Guidelines]:https://github.com/gregjlee/wsrAPI/wiki/BedroomType#search-parameter-guidelines
 
 ## MapSearch [getMapLight.cfc]
 Get partial listing data for a map area
