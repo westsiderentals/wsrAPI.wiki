@@ -13,15 +13,21 @@ The *count* parameter is used to determine which bedrooms types to pass.
 The user selects "4 bedrooms or more"  
 the bedroom types with a count of 4 or more should be passed 
 ```sh
-bedr4,5,6,7
+bedTypeList = 4,5,6,7
 ```  
 ###Count 0 Example  
 : the user selects "Studio or more"  
 The Studio type should be selected along with all the types with a count above 0.  
-"8, 1, 2, 3, 4, 5, 6, 7, 16, 17"  
+```sh
+bedTypeList = 8, 1, 2, 3, 4, 5, 6, 7, 16, 17
+```  
+
 The exception is that the other bedroom types with a count of 0 (single/loft/bachelor/shared) should not be included
 
 ###Count Below 0 Example
 For bedroom types with a negative count, do not include "or more"
 The User selects "Shared Bedroom"  
-All bedroom types with a negative count should be selected "12,13"
+All bedroom types with a negative count should be selected 
+```sh
+bedTypeList = 12,13
+```  
