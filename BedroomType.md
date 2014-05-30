@@ -11,7 +11,10 @@ Bedrooms should be selected as "# bedrooms or more" instead of "# bedrooms".
 The *count* parameter is used to determine which bedrooms types to pass.  
 ###Count Above 0 Example
 The user selects "4 bedrooms or more"  
-the bedroom types with a count of 4 or more should be passed "4,5,6,7"  
+the bedroom types with a count of 4 or more should be passed 
+```sh
+bedr4,5,6,7
+```  
 ###Count 0 Example  
 : the user selects "Studio or more"  
 The Studio type should be selected along with all the types with a count above 0.  
