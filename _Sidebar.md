@@ -7,7 +7,7 @@
   * [Favorites]
   * [Membership Purchases]
   * [Rental Application]
-* Model
+* Model  
   *[Bathroom Types]
   *[Bedroom Types]
   *[Extension Types]
