@@ -7,6 +7,20 @@
   * [Favorites]
   * [Membership Purchases]
   * [Rental Application]
+* Model
+  *[Bathroom Types]
+  *[Bedroom Types]
+  *[Extension Types]
+  *[Flooring Types]
+  *[Furnish Types]
+  *[Landlord Types]
+  *[Lease Types]
+  *[Member Types]
+  *[Parking Types]
+  *[Unit Types]
+  *[Offices]
+
+
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
 [Listing]:https://github.com/gregjlee/wsrAPI/wiki/Listing
@@ -17,3 +31,14 @@
 [Listing Alerts]:https://github.com/gregjlee/wsrAPI/wiki/Listing-Alerts
 [Membership Purchases]:https://github.com/gregjlee/wsrAPI/wiki/MembershipPurchases
 [Rental Application]:https://github.com/gregjlee/wsrAPI/wiki/RentalApplication
+[Bathroom Types]:https://github.com/gregjlee/wsrAPI/wiki/BathroomTypes
+[Bedroom Types]:https://github.com/gregjlee/wsrAPI/wiki/BedroomTypes
+[Extension Types]:https://github.com/gregjlee/wsrAPI/wiki/ExtensionTypes
+[Flooring Types]:https://github.com/gregjlee/wsrAPI/wiki/FlooringTypes
+[Furnish Types]:https://github.com/gregjlee/wsrAPI/wiki/FurnishTypes
+[Landlord Types]:https://github.com/gregjlee/wsrAPI/wiki/LandlordTypes
+[Lease Types]:https://github.com/gregjlee/wsrAPI/wiki/LeaseTypes
+[Member Types]:https://github.com/gregjlee/wsrAPI/wiki/MemberTypes
+[Parking Types]:https://github.com/gregjlee/wsrAPI/wiki/ParkingTypes
+[Unit Types]:https://github.com/gregjlee/wsrAPI/wiki/UnitTypes
+[Offices]:https://github.com/gregjlee/wsrAPI/wiki/Offices
