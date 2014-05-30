@@ -1,5 +1,8 @@
 #Search Listings
 search listing related methods
+## Bedroom/Bathroom Parameter Guidelines
+The bedroom and bathroom parameters should be selected as "# or more bedrooms" not just "# bedrooms".  This is to maximize the results.  
+
 ## MapSearch [getMapLight.cfc]
 Get partial listing data for a map area
 
