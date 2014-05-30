@@ -1,4 +1,4 @@
-#Search
+#Saved Searches
 ##Saved Searches [savedSearches.cfc]
 
 ### getSavedSearches method
