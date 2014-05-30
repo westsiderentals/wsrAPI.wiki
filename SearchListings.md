@@ -2,8 +2,8 @@
 search listing related methods
 
 ##Search Parameter Guidelines
-Bedrooms should be selected as "# bedrooms or more" instead of "# bedrooms".  
-The *count* parameter is used to determine which bedrooms types to pass.  
+Bedrooms and Bathrooms should be selected as "# bedrooms or more" instead of "# bedrooms".  
+The *count* parameter is used to determine which bedrooms/bathrooms types to pass.  
 ###Count Above 0 Example
 The user selects "4 bedrooms or more"  
 the bedroom types with a count of 4 or more should be passed 
