@@ -17,3 +17,8 @@ the bedroom types with a count of 4 or more should be passed "4,5,6,7"
 The Studio type should be selected along with all the types with a count above 0.  
 "8, 1, 2, 3, 4, 5, 6, 7, 16, 17"  
 The exception is that the other bedroom types with a count of 0 (single/loft/bachelor/shared) should not be included
+
+###Count Below 0 Example
+For bedroom types with a negative count, do not include "or more"
+The User selects "Shared Bedroom"  
+All bedroom types with a negative count should be selected "12,13"
