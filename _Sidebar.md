@@ -1,11 +1,12 @@
-[Home] |
-[Listing] |
-[Member] |
-[Favorites] |
-[Saved Searches] |
-[Listing Alerts] |
-[Membership Purchases] |
-[Rental Application] |
+
+* [Home]
+* [Listing]
+* [Member]
+* [Favorites]
+* [Saved Searches]
+* [Listing Alerts]
+* [Membership Purchases] |
+* [Rental Application] |
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
 [Listing]:https://github.com/gregjlee/wsrAPI/wiki/Listing
