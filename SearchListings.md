@@ -37,6 +37,7 @@ Get partial listing data for a map area
     + 0 for any
 + Request 
 ```sh
+secretShake = secretShake
 coordinates = POLYGON((-118.526809 33.974509,-118.457109 33.974509,-118.457109 34.073436,-118.526809 34.073436,-118.526809 33.974509))
 priceLow = 1000
 priceHigh = 2000
@@ -73,6 +74,7 @@ Get partial listing datat for selected areas
     * 0 for any
 + Request 
 ```sh
+secretShake = secretShake
 areaIds = 87,65
 priceLow = 1000
 priceHigh = 2000
