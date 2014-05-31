@@ -8,6 +8,7 @@ Get member info with username and password.  MemberTypeID of 0 is a Landlord.
 ```sh
 username = testuser
 password = testpassword
+secretShake = secretShake
 ```
 
 + Response for Regular Member
@@ -63,6 +64,7 @@ Get member info with memberID.  MemberTypeID of 0 is a Landlord.
 + Request 
 ```sh
 member_id = 123456
+secretShake = secretShake
 ```
 
 + Response for Regular Member
