@@ -7,6 +7,7 @@ Get a member's saved searches.
 + Request 
 ```sh
 member_id = 123456
+secretShake = secretShake
 ```
 
 + Response 
@@ -59,6 +60,7 @@ keyword =
 savedname = test
 zipcode = 90230
 closezips = 3  //mile radius
+secretShake = secretShake
 ```
 
 + Response 
@@ -72,6 +74,7 @@ Deletes a saved search
 ```sh
 member_id = 123456
 search_id = 28827322
+secretShake = secretShake
 ```
 
 + Response 
