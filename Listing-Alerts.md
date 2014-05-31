@@ -7,6 +7,7 @@ Get a member's Listing Alert.
 + Request 
 ```sh
 member_id = 123456
+secretShake = secretShake
 ```
 
 + Response 
@@ -52,6 +53,7 @@ profile_pricemin = 0
 profile_pricemax = 1800
 profile_pet = 0
 profile_ziplist = 
+secretShake = secretShake
 ```
 
 + Response 
@@ -74,6 +76,7 @@ search_minrent = 500
 mailinterval = 1,D //email daily “1,D”, email weekly “1,WW
 cancel = 0
 cellphone = 6161542212
+secretShake = secretShake
 ```
 
 + Response 
