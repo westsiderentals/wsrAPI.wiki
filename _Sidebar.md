@@ -17,6 +17,7 @@
   * [Lease Types]
   * [Member Types]
   * [Parking Types]
+  * [Property Types]
   * [Unit Types]
   * [Listing Types]
   * [Regions]
@@ -43,6 +44,7 @@
 [Lease Types]:https://github.com/gregjlee/wsrAPI/wiki/LeaseTypes
 [Member Types]:https://github.com/gregjlee/wsrAPI/wiki/MemberTypes
 [Parking Types]:https://github.com/gregjlee/wsrAPI/wiki/ParkingTypes
+[Property Types]:https://github.com/gregjlee/wsrAPI/wiki/PropertyTypes
 [Unit Types]:https://github.com/gregjlee/wsrAPI/wiki/UnitTypes
 [Listing Types]:https://github.com/gregjlee/wsrAPI/wiki/ListingTypes
 [Regions]:https://github.com/gregjlee/wsrAPI/wiki/Regions
