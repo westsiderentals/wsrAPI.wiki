@@ -128,6 +128,7 @@ Get the photo urls for a listing
 + Request 
 ```sh
 listing_id =233445
+secretShake = secretShake
 ```
 
 + Response
