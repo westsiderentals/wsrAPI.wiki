@@ -9,6 +9,7 @@ Get member's favorite listings.  This returns partial listing data.
 ```sh
 member_id = 123456
 sortBy = PRICE_FROM
+secretShake = secretShake
 ```
 
 + Response 
@@ -35,6 +36,7 @@ Add a listing to a member's favorites
 ```sh
 member_id = 123456
 listing_id = 1112783
+secretShake = secretShake
 ```
 
 + Response 
@@ -51,6 +53,7 @@ Remove a listing to a member's favorites
 ```sh
 member_id = 123456
 listing_id = 1112783
+secretShake = secretShake
 ```
 
 + Response 
