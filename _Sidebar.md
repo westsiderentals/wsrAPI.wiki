@@ -18,6 +18,7 @@
   * [Member Types]
   * [Parking Types]
   * [Unit Types]
+  * [Listing Types]
   * [Regions]
   * [Areas]
   * [Offices]
