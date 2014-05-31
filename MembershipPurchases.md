@@ -5,6 +5,7 @@ Upgrade a regular member to a Gold or Dual membership
 + Secret Shake - Add as first parameter
 + Request 
 ```sh
+secretShake = secretShake
 credit_card_no = 111530115431111
 credit_card_name = Test Name
 credit_card_exp_mo = 01
@@ -31,6 +32,7 @@ Extend the member's service
 + Secret Shake - Add as first parameter
 + Request 
 ```sh
+secretShake = secretShake
 credit_card_no = 111530115431111
 credit_card_name = Test Name
 credit_card_exp_mo = 01
