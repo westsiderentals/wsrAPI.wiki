@@ -27,6 +27,7 @@ credit_card_no =
 credit_card_zip = 
 credit_card_exp_mo = 01
 credit_card_exp_yr = 2014
+secretShake = secretShake
 ```
 
 + Response 
@@ -41,6 +42,7 @@ Get the member's rental application
 + Request 
 ```sh
 member_id = 4975181
+secretShake = secretShake
 ```
 
 + Response 
@@ -181,6 +183,7 @@ EVICTED = 0
 EVICTED_EXP = sdkfjkdjf
 CONVICTED = 0
 CONVICTED_EXP = skdfjdkfjkj
+secretShake = secretShake
 ```
 
 + Response 
