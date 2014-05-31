@@ -11,6 +11,7 @@ Get the full listing data
 + Request
 ```sh
 listing_id = 123456
+secretShake = secretShake
 ```
 + Response
 ```sh
