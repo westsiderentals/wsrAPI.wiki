@@ -18,6 +18,8 @@
   * [Member Types]
   * [Parking Types]
   * [Unit Types]
+  * [Regions]
+  * [Areas]
   * [Offices]
 
 
@@ -41,4 +43,6 @@
 [Member Types]:https://github.com/gregjlee/wsrAPI/wiki/MemberTypes
 [Parking Types]:https://github.com/gregjlee/wsrAPI/wiki/ParkingTypes
 [Unit Types]:https://github.com/gregjlee/wsrAPI/wiki/UnitTypes
+[Regions]:https://github.com/gregjlee/wsrAPI/wiki/Regions
+[Areas]:https://github.com/gregjlee/wsrAPI/wiki/Areas
 [Offices]:https://github.com/gregjlee/wsrAPI/wiki/Offices
