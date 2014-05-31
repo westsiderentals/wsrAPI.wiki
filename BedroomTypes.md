@@ -5,6 +5,7 @@
 * name  
 * visible - whether or not the site displays this option  
 * count - bedroom count for the option  
+
 ##Search Parameter Guidelines
 Bedrooms and Bathrooms should be selected as "# bedrooms or more" instead of "# bedrooms".  
 The *count* parameter is used to determine which bedrooms/bathrooms types to pass.  
