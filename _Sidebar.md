@@ -43,6 +43,7 @@
 [Member Types]:https://github.com/gregjlee/wsrAPI/wiki/MemberTypes
 [Parking Types]:https://github.com/gregjlee/wsrAPI/wiki/ParkingTypes
 [Unit Types]:https://github.com/gregjlee/wsrAPI/wiki/UnitTypes
+[Listing Types]:https://github.com/gregjlee/wsrAPI/wiki/ListingTypes
 [Regions]:https://github.com/gregjlee/wsrAPI/wiki/Regions
 [Areas]:https://github.com/gregjlee/wsrAPI/wiki/Areas
 [Offices]:https://github.com/gregjlee/wsrAPI/wiki/Offices
