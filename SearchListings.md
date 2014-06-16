@@ -27,6 +27,20 @@ All bedroom types with a negative count should be selected
 bedTypeList = 12,13
 ```  
 
+###Member Price Options
+The allowed price range for searching is $0(any)-$30,000  
+The prices should increment by 100's until $15k, where it should increment by 500's until 30k
+```sh
+0,100,200,300..14900,15000,15500,16000..30000
+```  
+###Guest Price Options
+The allowed price range for searching is $0(any)-$30,000  
+The prices should increment by 500's until $30k
+```sh
+0,500,1000,1500....30000
+```  
+
+
 ## MapSearch [getMapLight.cfc]
 Get partial listing data for a map area
 
