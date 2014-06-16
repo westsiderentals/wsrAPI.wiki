@@ -40,6 +40,11 @@ The prices should increment by 500's until $30k
 0,500,1000,1500....30000
 ```  
 
+###Member Area/Region Options
+A logged in member should be able to select multiple areas
+
+###Guest Area/Region Options
+Guest users should only be able to select single regions for searching, not areas
 
 ## MapSearch [getMapLight.cfc]
 Get partial listing data for a map area
