@@ -17,7 +17,7 @@ flooring_type_id | name | visible | listOrder
 6 | Hardwood and Tile Floors | TRUE | 9
 7 | Carpet and Tile Floors | TRUE | 10
 8 | "Carpet, Hardwood and Tile Floors" | TRUE | 11
-9 |  | TRUE | 1
+9 |  | FALSE | 1
 10 | New Hardwood Floors | TRUE | 5
 11 | New Tile Floors | TRUE | 7
 12 | Concrete | TRUE | 12
