@@ -3,7 +3,7 @@
 * area_id  
 * name  
 * region_id - region that this area is a part of 
-* listOrder - the order the site displays the option  
+* listOrder - the order the site displays the option (if listOrder = NULL, visible=false)  
 * googleName - the name used by google search to locate this area  
 
 ##Types
