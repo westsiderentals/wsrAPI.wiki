@@ -35,7 +35,7 @@ area_id | name | region_id | listOrder | googleName
 24 | Rolling Hills Estates | 4 | 46 | NULL
 25 | Arleta | 9 | 3 | NULL
 27 | Palos Verdes Estates | 4 | 39 | NULL
-28 | Agua Dulce | 15 | 2 | NULL
+28 | Agua Dulce | 10 | 2 | NULL
 29 | Larchmont | 5 | 17 | NULL
 30 | Cheviot Hills | 1 | 6 | NULL
 31 | Lennox | 13 | 30 | NULL
