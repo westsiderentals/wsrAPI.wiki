@@ -84,3 +84,10 @@ Method: createListing
 
 ```
 
++ response
+```sh
+"LISTING_ID" = 1125091
+"PROPERTY_ID" = 866506
+```
+
+
