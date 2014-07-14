@@ -80,7 +80,7 @@ Method: createListing
 "availdate" ="01/10/2014"
 "signrequest" =1
 "request_sign_notes" ="Place sign outside my door"	
-"secretShake" ="Master08!"
+"secretShake" ="secretshake"
 
 ```
 
