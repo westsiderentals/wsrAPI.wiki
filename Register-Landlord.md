@@ -5,24 +5,24 @@ Method: registerLandlord
 ###Parameters
 + request
 ```sh
-,@"username" value="test123">
-,@"password" value="123456">
-,@"landlord_type_id" value=1> (numeric value)
-,@"first_name" value="alice">
-,@"last_name" value="tiu">
-,@"company_name" value="xyz Inc">	
-,@"ll_street_number" value="1156">
-,@"ll_street_address" value="w 36th pl">
-,@"ll_unit" value="111">
-,@"ll_city" value="Culver City">
-,@"ll_state" value=7> (numeric value)
-,@"ll_zipcode" value="90230">
-,@"ll_phone" value="(323) 444-8585">
-,@"ll_phone_ext" value="1234">		
-,@"ll_fax" value="(323) 333-4545">
-,@"ll_email" value="xyz@yahoo.com">
-,@"website" value="http://www.xyz.com">
-,@"secretShake" value="secretshake">
+"username = demouser1",
+"password = demouser1",
+"landlord_type_id = 1", (number)
+"first_name = Greg",
+"last_name = Lee",
+"company_name = ",
+"ll_street_number = 680",
+"ll_street_address = fleet st",
+"ll_unit = ",
+"ll_city = gotham",
+"ll_state = 7",   (number)
+"ll_zipcode = 90401",
+"ll_phone = (626)921-6136",
+"ll_phone_ext = ",
+"ll_fax = ",
+"ll_email = wsr@gmail.com",
+"website = ",
+"secretShake = secretshake"
 ```
 
 + response
