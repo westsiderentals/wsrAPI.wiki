@@ -26,6 +26,7 @@ Method: registerLandlord
 ```
 
 + response
+* get landlord_id
 ```sh
  
 {
