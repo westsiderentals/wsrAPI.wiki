@@ -1,4 +1,4 @@
-#Create Listing
+#Listing Actions
 API: http://www.westsiderentals.com/api/createListing.cfc?wsdl  
 
 Method: createListing
