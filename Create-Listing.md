@@ -2,7 +2,7 @@
 API: http://www.westsiderentals.com/api/createListing.cfc?wsdl  
 
 Method: createListing
-
+*for current live listings, only give them the option to "editOnly" and "postLater"
 ###Parameters
 +params with types  
 
