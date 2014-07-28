@@ -1,10 +1,10 @@
 #Landlord Listings
 ## Get Landlord Listings [getListingsLandlord.cfc]
 Get a landlord's listings
-*
+*  set the category you want to 1, the rest to zero
 ### getListingsLandlord method
 
-+ Request 
++ Request for rented listings
 ```sh
 currentOnly = 0;
 "landlord_id" = 1432964;
