@@ -1,6 +1,5 @@
 #Listing Actions
-API: http://www.westsiderentals.com/api/markAvailable.cfc?wsdl  
-
+###API: http://www.westsiderentals.com/api/markAvailable.cfc?wsdl  
 Method: markAvailable
 ###Parameters
 + request
@@ -12,9 +11,9 @@ Method: markAvailable
 + response
 ```sh
 Success
-```
+```  
 
-API: http://www.westsiderentals.com/api/markRented.cfc?wsdl  
+###API: http://www.westsiderentals.com/api/markRented.cfc?wsdl  
 
 Method: markRented
 ###Parameters
@@ -29,7 +28,7 @@ Method: markRented
 Success
 ```
 
-API: http://www.westsiderentals.com/api/markDeleted.cfc?wsdl  
+###API: http://www.westsiderentals.com/api/markDeleted.cfc?wsdl  
 
 Method: markDeleted
 ###Parameters
