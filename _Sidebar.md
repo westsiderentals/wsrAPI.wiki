@@ -7,6 +7,11 @@
   * [Favorites]
   * [Membership Purchases]
   * [Rental Application]
+* Landlord
+  * [Get Listings]
+  * [Create Listing]
+  * [Listing Actions]
+  * [Messages]
 * Model  
   * [Bathroom Types]
   * [Bedroom Types]
@@ -50,3 +55,7 @@
 [Regions]:https://github.com/gregjlee/wsrAPI/wiki/Regions
 [Areas]:https://github.com/gregjlee/wsrAPI/wiki/Areas
 [Offices]:https://github.com/gregjlee/wsrAPI/wiki/Offices
+[Get Listings]:https://github.com/gregjlee/wsrAPI/wiki/Landlord-listings
+[Create Listing]:https://github.com/gregjlee/wsrAPI/wiki/Create-Listing
+[Listing Actions]:https://github.com/gregjlee/wsrAPI/wiki/Listing-Actions
+[Messages]:https://github.com/gregjlee/wsrAPI/wiki/Messages
