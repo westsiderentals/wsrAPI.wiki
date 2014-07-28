@@ -144,7 +144,7 @@ WEBSITE = "";
 ```
 
 
-#Register Landlord
+#Check if username is taken
 API: http://www.westsiderentals.com/api/checkUsername.cfc?wsdl
 
 
