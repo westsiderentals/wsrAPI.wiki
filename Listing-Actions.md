@@ -1,7 +1,8 @@
 #Listing Actions
+###Mark Listing Available
 API: http://www.westsiderentals.com/api/markAvailable.cfc?wsdl  
 Method: markAvailable
-###Parameters
+
 + request
 ```sh
 "listing_id" =1375714
@@ -13,10 +14,10 @@ Method: markAvailable
 Success
 ```  
 
+###Mark Listing Rented
 API: http://www.westsiderentals.com/api/markRented.cfc?wsdl  
-
 Method: markRented
-###Parameters
+
 + request
 ```sh
 "listing_id" =1375714
@@ -28,10 +29,10 @@ Method: markRented
 Success
 ```
 
+###Mark Listing Deleted
 API: http://www.westsiderentals.com/api/markDeleted.cfc?wsdl  
-
 Method: markDeleted
-###Parameters
+
 + request
 ```sh
 "listing_id" =1375714
