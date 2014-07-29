@@ -9,7 +9,7 @@ Get a landlord's listings
 currentOnly = 0;
 "landlord_id" = 1432964;
  rented = 1;
-scheduleOnly = 0;
+scheduledOnly = 0;
 secretShake = secretShake
 ```
 
