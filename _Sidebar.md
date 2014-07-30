@@ -12,6 +12,7 @@
   * [Create Listing]
   * [Listing Actions]
   * [Messages]
+  * [Photos]
 * Model  
   * [Bathroom Types]
   * [Bedroom Types]
@@ -59,3 +60,4 @@
 [Create Listing]:https://github.com/gregjlee/wsrAPI/wiki/Create-Listing
 [Listing Actions]:https://github.com/gregjlee/wsrAPI/wiki/Listing-Actions
 [Messages]:https://github.com/gregjlee/wsrAPI/wiki/Messages
+[Photos]:https://github.com/gregjlee/wsrAPI/wiki/Photos
