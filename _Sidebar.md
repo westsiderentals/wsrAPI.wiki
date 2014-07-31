@@ -29,7 +29,7 @@
   * [Regions]
   * [Areas]
   * [Offices]
-[Style Sheet]
+* [StyleSheet]
 
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
