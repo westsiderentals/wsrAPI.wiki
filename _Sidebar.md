@@ -26,10 +26,10 @@
   * [Property Types]
   * [Unit Types]
   * [Listing Types]
+  * [CreditCard Types]
   * [Regions]
   * [Areas]
   * [Offices]
-  * [CreditCard Types]
 * [StyleSheet]
 
 
