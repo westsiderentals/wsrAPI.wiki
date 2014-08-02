@@ -1,4 +1,4 @@
-#Bathroom Types
+#CreditCard Type
 ##Parameters
 * creditcard_type_id
 * creditcard_name
