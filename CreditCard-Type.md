@@ -4,7 +4,7 @@
 * creditcard_name
 
 ##Types
-bathroom_type_id | creditcard_name
+creditcard_type_id | creditcard_name
 -----------------|----------------
 1 | American Express
 2 | Visa
