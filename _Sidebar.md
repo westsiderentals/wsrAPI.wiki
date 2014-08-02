@@ -29,6 +29,7 @@
   * [Regions]
   * [Areas]
   * [Offices]
+  * [CreditCard Types]
 * [StyleSheet]
 
 
@@ -56,6 +57,7 @@
 [Regions]:https://github.com/gregjlee/wsrAPI/wiki/Regions
 [Areas]:https://github.com/gregjlee/wsrAPI/wiki/Areas
 [Offices]:https://github.com/gregjlee/wsrAPI/wiki/Offices
+[CreditCard Types]:https://github.com/gregjlee/wsrAPI/wiki/CreditCardTypes
 [Get Listings]:https://github.com/gregjlee/wsrAPI/wiki/Landlord-listings
 [Create Listing]:https://github.com/gregjlee/wsrAPI/wiki/Create-Listing
 [Listing Actions]:https://github.com/gregjlee/wsrAPI/wiki/Listing-Actions
