@@ -13,6 +13,7 @@
   * [Listing Actions]
   * [Messages]
   * [Photos]
+  * [Register Landlord]
 * Model  
   * [Bathroom Types]
   * [Bedroom Types]
@@ -64,3 +65,4 @@
 [Messages]:https://github.com/gregjlee/wsrAPI/wiki/Messages
 [Photos]:https://github.com/gregjlee/wsrAPI/wiki/Photos
 [StyleSheet]:https://github.com/gregjlee/wsrAPI/wiki/StyleSheet
+[Register Landlord]:https://github.com/gregjlee/wsrAPI/wiki/Register-Landlord
