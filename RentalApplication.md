@@ -48,7 +48,7 @@ secretShake = secretShake
 + Response 
 ```sh
 "ALL_OCCUPANTS" = "";
-BIRTHDATE = "1900-01-01T08:00:00.000Z";        * web service returns "true" if birthdate is empty
+BIRTHDATE = "1900-01-01T08:00:00.000Z"; * web service returns "true" if birthdate is empty
 CONVICTED = false;
 "CONVICTED_EXP" = skdfjdkfjkj;
 "CREDIT_PROBLEMS" = true;
