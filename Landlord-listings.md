@@ -2,6 +2,7 @@
 ## Get Landlord Listings [getListingsLandlord.cfc]
 Get a landlord's listings
 *  set the category you want to 1, the rest to zero
+*  dotNet = false in ksoap api for android.
 ### getListingsLandlord method
 
 + Request for rented listings
@@ -11,7 +12,6 @@ currentOnly = 0;
  rented = 1;
 scheduledOnly = 0;
 secretShake = secretShake
-dotNet = false
 ```
 
 + Response 
