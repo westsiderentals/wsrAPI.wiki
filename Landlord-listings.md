@@ -11,6 +11,7 @@ currentOnly = 0;
  rented = 1;
 scheduledOnly = 0;
 secretShake = secretShake
+dotNet = false
 ```
 
 + Response 
