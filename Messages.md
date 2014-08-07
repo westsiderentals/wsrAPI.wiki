@@ -70,3 +70,27 @@ http://www.westsiderentals.com/api/testgetSentMessages.cfm
 </cfinvoke>
 
 ```
+
+#Delete Message 
+http://www.westsiderentals.com/api/removeMessage.cfc?wsdl
+
+Test Page to call the API
+www.westsiderentals.com/api/testRemoveMessage.cfm
+
+If you want other message IDs to test here are some more:
+2123430
+2123431
+2123432
+2123434
+2123435
+2123440
+
+```sh
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="removeMessage" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/removeMessage.cfc?wsdl" refreshwsdl="yes">
+    <cfinvokeargument name="login_id" value="6133724">    
+    <cfinvokeargument name="message_id" value="6133724">
+    <cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+```
