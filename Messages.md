@@ -53,3 +53,20 @@ http://www.westsiderentals.com/api/testSendMessage.cfm
     <cfinvokeargument name="secretShake" value="Master08!">        
 </cfinvoke>
 ```
+
+
+Another API completed to get Sent Messages
+http://www.westsiderentals.com/api/getSentMessages.cfc?wsdl
+
+Test Call for this API is
+http://www.westsiderentals.com/api/testgetSentMessages.cfm
+```sh
+
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="getSentMessages" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getSentMessages.cfc?wsdl" refreshwsdl="yes">
+    <cfinvokeargument name="login_id" value="6133724">    
+    <cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+
+```
