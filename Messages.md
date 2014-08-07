@@ -32,7 +32,7 @@ Method: getInbox
 )
 ```
 
-API to Send Messsage for Landlord is now completed
+#Send Messsages 
 http://www.westsiderentals.com/api/sendMessage.cfc?wsdl
 
 Testing the Message
@@ -55,7 +55,7 @@ http://www.westsiderentals.com/api/testSendMessage.cfm
 ```
 
 
-Another API completed to get Sent Messages
+#Get Sent Messages
 http://www.westsiderentals.com/api/getSentMessages.cfc?wsdl
 
 Test Call for this API is
