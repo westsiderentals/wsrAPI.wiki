@@ -11,9 +11,9 @@
   * [Get Listings]
   * [Create Listing]
   * [Listing Actions]
-  * [Messages]
   * [Photos]
   * [Register Landlord]
+* [Messages]
 * Model  
   * [Bathroom Types]
   * [Bedroom Types]
