@@ -38,7 +38,7 @@ http://www.westsiderentals.com/api/sendMessage.cfc?wsdl
 Testing the Message
 http://www.westsiderentals.com/api/testSendMessage.cfm
 
-This sends a message to my account (screenshot attached)
+```sh
 
 <cfsetting requesttimeout="3600">
 
@@ -52,3 +52,4 @@ This sends a message to my account (screenshot attached)
     <cfinvokeargument name="listing_id" value="6133724">    
     <cfinvokeargument name="secretShake" value="Master08!">        
 </cfinvoke>
+```
