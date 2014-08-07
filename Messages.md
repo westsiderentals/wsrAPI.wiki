@@ -31,3 +31,24 @@ Method: getInbox
     },
 )
 ```
+
+API to Send Messsage for Landlord is now completed
+http://www.westsiderentals.com/api/sendMessage.cfc?wsdl
+
+Testing the Message
+http://www.westsiderentals.com/api/testSendMessage.cfm
+
+This sends a message to my account (screenshot attached)
+
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="sendMessage" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/sendMessage.cfc?wsdl" refreshwsdl="yes">
+    <cfinvokeargument name="login_from" value="6133724">    
+    <cfinvokeargument name="login_to" value="5702704">    
+    <cfinvokeargument name="from_name" value="Test Landlord">    
+    <cfinvokeargument name="to_name" value="Nasi Peretz">    
+    <cfinvokeargument name="subject" value="Hello">    
+    <cfinvokeargument name="body" value="Test Message">    
+    <cfinvokeargument name="listing_id" value="6133724">    
+    <cfinvokeargument name="secretShake" value="Master08!">        
+</cfinvoke>
