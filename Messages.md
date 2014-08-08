@@ -71,6 +71,25 @@ http://www.westsiderentals.com/api/testgetSentMessages.cfm
 
 ```
 
+```sh
+ {
+            BODY = "A member has submitted his/her application for rental of the listing at 1156 West 36th Place \n\n\t\t\t\tThe application can be downloaded here: |$((|a href=\"/rentapppdf.cfm?appid=222123\" target=\"_blank\"|))$|Member #4975181 Application|$((|/a|))$|\n\n\t\t\t\tNOTE: THIS APPLICATION IS UNSIGNED. IN ORDER TO RUN A CREDIT CHECK OR OTHER TENANT SCREENING SERVICES YOU MUST HAVE THE APPLICANT SIGN THE APPLICATION IN PERSON!!!\n\n\t\t\t\tALSO NOTE THAT BEFORE YOU CAN RECEIVE CREDIT CHECKS OR OTHER TENANT SCREENING SERVICES FROM WESTSIDE RENTALS YOU MUST BECOME REGISTERED AND COMPLIANT PURSUANT TO FEDERAL LAW AND CREDIT BUREAU REQUIREMENT. TO LEARN MORE ABOUT GETTING REGISTERED AND COMPLIANT PLEASE VISIT http://www.westsiderentals.com/tenantscreening.\n\n\t\t\t\t";
+            "DATE_POSTED" = "2014-04-18T20:46:00.000Z";
+            FORCEEMAILSUBJECT = "";
+            "FROM_NAME" = "Greg Lee";
+            ISAPP = 1;
+            "LISTING_ID" = 1089176;
+            "LOGIN_FROM" = 6202370;
+            "LOGIN_TO" = 5891842;
+            "MESSAGE_ID" = 2065783;
+            RECEIVED = false;
+            "REMOVE_RCVD" = false;
+            "REMOVE_SENT" = false;
+            SUBJECT = "Rental Application";
+            "TO_NAME" = Landlord;
+        },
+```
+
 #Delete Message 
 http://www.westsiderentals.com/api/removeMessage.cfc?wsdl
 
