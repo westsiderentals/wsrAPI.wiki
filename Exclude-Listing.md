@@ -1,9 +1,9 @@
-#Exclude Listing [excludeListing.cfc]
+#Exclude Listing  
+http://www.westsiderentals.com/api/excludeListing.cfc?wsdl  
 mark listing from appearing to user
 + Request 
 ```sh
 Completed this new API to Exclude listings
-http://www.westsiderentals.com/api/excludeListing.cfc?wsdl
 
 Sample Page
 http://www.westsiderentals.com/api/testExcludeListing.cfm
