@@ -34,9 +34,20 @@ Add a listing to a member's favorites
 
 + Request 
 ```sh
-member_id = 123456
-listing_id = 1112783
-secretShake = secretShake
+Completed this new API to Exclude listings
+http://www.westsiderentals.com/api/excludeListing.cfc?wsdl
+
+Sample Page
+http://www.westsiderentals.com/api/testExcludeListing.cfm
+
+Test content on the page
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="excludeListing" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/excludeListing.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="listing_id" value="6133724">	
+	<cfinvokeargument name="member_id" value="6133724">
+	<cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
 ```
 
 + Response 
