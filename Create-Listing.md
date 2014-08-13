@@ -2,10 +2,10 @@
 API: http://www.westsiderentals.com/api/createListing.cfc?wsdl  
 
 Method: createListing
-<br>*for current live listings, only give them the option to "editOnly" and "postLater"
-<br>*priceTo is used to specify rent payment recurrence aka daily, weekly or monthly.
+<br> * for current live listings, only give them the option to "editOnly" and "postLater"
+<br> * priceTo is used to specify rent payment recurrence aka daily, weekly or monthly.
 ###Parameters
-+params with types  
++ params with types  
 
 ```sh
 "landlord_id" type="double"
