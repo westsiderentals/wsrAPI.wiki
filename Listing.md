@@ -121,6 +121,22 @@ YARD = false;
 ZIPCODE = 90403;
 ```
 
+## get listingID with textID
+```sh
+WSDL
+http://www.westsiderentals.com/api/getListingID.cfc?Wsdl
+
+Sample
+http://www.westsiderentals.com/api/testTextID.cfm
+
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="getListingID" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getListingID.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="text_id" value="k4635">
+	<cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+```  
+
 ## Listing Photos [getPhotos.cfc]
 Get the photo urls for a listing
 ### getPhotos method 
