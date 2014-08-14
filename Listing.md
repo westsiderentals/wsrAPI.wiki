@@ -133,7 +133,7 @@ http://www.westsiderentals.com/api/testTextID.cfm
 
 <cfinvoke method="getListingID" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getListingID.cfc?wsdl" refreshwsdl="yes">
 	<cfinvokeargument name="text_id" value="k4635">
-	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 ```  
 
