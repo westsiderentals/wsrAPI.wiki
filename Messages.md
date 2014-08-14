@@ -50,7 +50,7 @@ http://www.westsiderentals.com/api/testSendMessage.cfm
     <cfinvokeargument name="subject" value="Hello">    
     <cfinvokeargument name="body" value="Test Message">    
     <cfinvokeargument name="listing_id" value="6133724">    
-    <cfinvokeargument name="secretShake" value="Master08!">        
+    <cfinvokeargument name="secretShake" value="secretShake">        
 </cfinvoke>
 ```
 
@@ -66,7 +66,7 @@ http://www.westsiderentals.com/api/testgetSentMessages.cfm
 
 <cfinvoke method="getSentMessages" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getSentMessages.cfc?wsdl" refreshwsdl="yes">
     <cfinvokeargument name="login_id" value="6133724">    
-    <cfinvokeargument name="secretShake" value="Master08!">
+    <cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 
 ```
@@ -110,6 +110,6 @@ If you want other message IDs to test here are some more:
 <cfinvoke method="removeMessage" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/removeMessage.cfc?wsdl" refreshwsdl="yes">
     <cfinvokeargument name="login_id" value="6133724">    
     <cfinvokeargument name="message_id" value="6133724">
-    <cfinvokeargument name="secretShake" value="Master08!">
+    <cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 ```
