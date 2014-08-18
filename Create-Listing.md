@@ -99,7 +99,7 @@ Method: createListing
 "zipcode" ="91381"		
 "lat" ="34.3892"
 "lon" ="118.5883"
-"area_id" =1
+"area_id" =1  (unused, must be set to 1)
 "use_alt_address" =0
 "alt_address" =""
 "contact_name" ="William Tiu"
