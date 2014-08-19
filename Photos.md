@@ -12,6 +12,16 @@ isPrimary
 secretShake
 ```
 
+###Upload multiple photo URLs To WSR DB
+*http://www.westsiderentals.com/api/uploadMultiplePhotos.cfc?wsdl  
+method - uploadMultiplePhotos
++ request
+```sh
+listing_id
+photoUrls = "http://static.westsiderentals.com/photos/landlords/photos/201407/07182014224133_236HalfSpalding107.jpg,http://static.westsiderentals.com/photos/landlords/photos/201408/08172014130423_IMG8413.JPG"
+secretShake
+```
+
 ## Listing Photos [getPhotos.cfc]
 Get the photo urls for a listing
 ### getPhotos method 
