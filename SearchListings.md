@@ -120,6 +120,7 @@ furnList = 0
 )
 ```
 ##map search with excluding
+http://www.westsiderentals.com/api/getMapLightFull.cfc?wsdl  
 2.http://www.westsiderentals.com/api/testMapLight.cfm
 
 ```sh
@@ -146,6 +147,7 @@ furnList = 0
 <cfdump var="#rawXMLoutput1#">
 ```
 ##area Search with excluding
+http://www.westsiderentals.com/api/getAreaSearchLightFull.cfc?wsdl  
 http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm 
 
 ```sh
