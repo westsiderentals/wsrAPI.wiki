@@ -119,3 +119,53 @@ furnList = 0
     }
 )
 ```
+##map search with excluding
+2.http://www.westsiderentals.com/api/testMapLight.cfm
+
+```sh
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="getMap" returnvariable="rawXMLoutput1" webservice="http://www.westsiderentals.com/api/getMapLightFull.cfc?wsdl" refreshwsdl="yes">
+
+
+	<cfinvokeargument name="coordinates" value="POLYGON((-118.50726943463086 34.04272889248153,-118.47637005150318 34.04272889248153,-118.47637005150318 34.00580875697798,-118.50726943463086 34.00580875697798,-118.50726943463086 34.04272889248153))">
+	<cfinvokeargument name="priceLow" value="500">
+	<cfinvokeargument name="priceHigh" value="1000">
+	<cfinvokeargument name="leaseTypeList" value="0">
+	<cfinvokeargument name="propTypeList" value="0">
+	<cfinvokeargument name="bedTypeList" value="0">
+	<cfinvokeargument name="bathTypeList" value="0">
+	<cfinvokeargument name="petsList" value="0">
+	<cfinvokeargument name="furnList" value="0">
+	<cfinvokeargument name="memberID" value="6133724">
+	<cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+
+<h1>Raw Data</h1>
+
+<cfdump var="#rawXMLoutput1#">
+```
+##area Search with excluding
+http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm 
+
+```sh
+
+<cfinvoke method="getAreaSearchLight" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getAreaSearchLightFull.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="areaIds" value="65,87">
+	<cfinvokeargument name="priceLow" value="0">
+	<cfinvokeargument name="priceHigh" value="3000">
+	<cfinvokeargument name="propTypeList" value="12">
+	<cfinvokeargument name="leaseTypeList" value="0">
+	<cfinvokeargument name="bedTypeList" value="4,6,7,16,5,3,2,17">
+	<cfinvokeargument name="bathTypeList" value="0">
+	<cfinvokeargument name="petsList" value="0">
+	<cfinvokeargument name="furnList" value="0">
+	<cfinvokeargument name="memberID" value="6133724">
+</cfinvoke>
+
+<h1>Raw Data</h1>
+
+<cfdump var="#rawXMLoutput#">
+```
+
