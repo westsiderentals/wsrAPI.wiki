@@ -24,7 +24,7 @@ success
 ```
 
 
-#Exclude Listing  
+#Clear Excluded Listing  
 http://www.westsiderentals.com/api/clearExcludedListing.cfc?wsdl  
 delete listing from excluded listing
 + Request 
