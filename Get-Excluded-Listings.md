@@ -14,7 +14,7 @@ Test content on the page
 
 <cfinvoke method="getExcludedListings" returnvariable="rawXMLoutput1" webservice="http://www.westsiderentals.com/api/getExcludedListings.cfc?wsdl" refreshwsdl="yes">    
     <cfinvokeargument name="member_id" value="4583270">
-    <cfinvokeargument name="secretShake" value="Master08!">    
+    <cfinvokeargument name="secretShake" value="secretShake">    
 </cfinvoke>
 
 <h1>Raw Data</h1>
