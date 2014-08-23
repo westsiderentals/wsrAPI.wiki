@@ -24,6 +24,35 @@ success
 ```
 
 
+#Exclude Listing  
+http://www.westsiderentals.com/api/clearExcludedListing.cfc?wsdl  
+delete listing from excluded listing
++ Request 
+```sh
+
+Sample Page
+http://www.westsiderentals.com/api/testclearexcludelisting.cfm
+
+Test content on the page
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="clearExcludeListing" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/clearexcludedListing.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="listing_id" value="6133724">	
+	<cfinvokeargument name="member_id" value="6133724">
+	<cfinvokeargument name="secretShake" value="secretShake">
+</cfinvoke>
+
+<h1>Raw Data</h1>
+
+<cfdump var="#rawXMLoutput#">
+```
+
++ Response 
+```sh
+success
+```
+
+
 
 # Get Excluded Listings
 http://westsiderentals.com/api/getExcludedListings.cfc?wsdl  
