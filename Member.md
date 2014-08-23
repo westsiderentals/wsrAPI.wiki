@@ -113,8 +113,6 @@ zip = 90401;
 ```
 
 ##getFacebook
-Here is the facebook Login API.  Let me know if you guys have any questions.
-
 API:
 http://www.westsiderentals.com/api/getFacebookLogin.cfc?wsdl
 
