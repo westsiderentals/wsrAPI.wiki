@@ -111,3 +111,20 @@ username = testuser;
 zip = 90401;
 
 ```
+
+##getFacebook
+Here is the facebook Login API.  Let me know if you guys have any questions.
+
+API:
+http://www.westsiderentals.com/api/getFacebookLogin.cfc?wsdl
+
+Method: 
+getFacebookLogin
+
+Parameters:
+```sh
+<cfinvoke method="getFacebookLogin" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getFacebookLogin.cfc?wsdl" refreshwsdl="yes">
+   <cfinvokeargument name="fbuserid" value="777406745655826">   
+   <cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+```
