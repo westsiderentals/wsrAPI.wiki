@@ -3,7 +3,7 @@ http://www.westsiderentals.com/api/newMember.cfc?wsdl
 Here is the working example of signup page on desktop site: 
 https://www.westsiderentals.com/secure/signup_fb.cfm
 
-*Pass facebook user id as argument if you want to signup user with facebook login. Note that when u are passing fbuserid, you dont need to pass username/pass. On app, please hide username/pass fields as soon as user connects his fb account with WSR. 
+*Pass facebook user id as argument if you want to signup user with facebook login. Note that when u are passing fbuserid, DO NOT pass username/pass. On app, please hide username/pass fields as soon as user connects his fb account with WSR. 
 
 ```sh
 "member_id" type="double"  // used for renewing a member later
