@@ -7,6 +7,7 @@
   * [SignUp Member]
   * [Favorites]
   * [Exclude Listing]
+  * [Get Excluded Listings]
   * [Membership Purchases]
   * [Rental Application]
 * Landlord
@@ -69,4 +70,5 @@
 [StyleSheet]:https://github.com/gregjlee/wsrAPI/wiki/StyleSheet
 [Register Landlord]:https://github.com/gregjlee/wsrAPI/wiki/Register-Landlord
 [Exclude Listing]:https://github.com/gregjlee/wsrAPI/wiki/Exclude-Listing
+[Get Excluded Listings]:https://github.com/gregjlee/wsrAPI/wiki/Get-Excluded-Listings
 [Signup Member]:https://github.com/gregjlee/wsrAPI/wiki/Signup-new-member
