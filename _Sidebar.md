@@ -15,6 +15,7 @@
   * [Listing Actions]
   * [Photos]
   * [Register Landlord]
+  * [Enhance Listing]
 * [Messages]
 * Model  
   * [Bathroom Types]
@@ -34,6 +35,8 @@
   * [Areas]
   * [Offices]
 * [StyleSheet]
+
+[Enhance Listing]
 
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
