@@ -16,6 +16,7 @@
   * [Photos]
   * [Register Landlord]
   * [Enhance Listing]
+  * [Get Views]
 * [Messages]
 * Model  
   * [Bathroom Types]
@@ -37,7 +38,7 @@
 * [StyleSheet]
 
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
-
+[Get Views]:https://github.com/gregjlee/wsrAPI/wiki/Get-Views
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
 [Listing]:https://github.com/gregjlee/wsrAPI/wiki/Listing
