@@ -13,5 +13,5 @@ BaseURL: http://www.westsiderentals.com/api/
 * name="listing_id" value="413213"
 * name="cardname" value="Nasi Peretz"
 * name="typeOfFeaturedRental" value="1"   
-* name="secretShake" value="Master08!" 
+* name="secretShake" value= 
 
