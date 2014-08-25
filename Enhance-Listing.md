@@ -12,6 +12,6 @@ name="cvv" value="580"
 name="cardnumber" value="4111111111111111"
 name="listing_id" value="413213"
 name="cardname" value="Nasi Peretz"
- name="typeOfFeaturedRental" value="1"   
- name="secretShake" value="Master08!" 
+name="typeOfFeaturedRental" value="1"   
+name="secretShake" value="Master08!" 
 
