@@ -17,6 +17,7 @@
   * [Register Landlord]
   * [Enhance Listing]
   * [Get Views]
+  * [Price Compare]
 * [Messages]
 * Model  
   * [Bathroom Types]
@@ -39,6 +40,7 @@
 
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
 [Get Views]:https://github.com/gregjlee/wsrAPI/wiki/Get-Views
+[Price Compare]:https://github.com/gregjlee/wsrAPI/wiki/Price-Compare
 
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
 [Listing]:https://github.com/gregjlee/wsrAPI/wiki/Listing
