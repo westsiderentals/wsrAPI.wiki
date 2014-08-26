@@ -36,7 +36,7 @@ Update a member's listing alert
 + Request 
 ```sh
 member_id = 123455
-wishlist_disable = 1
+wishlist_disable = 1 //1 alerts off or 0 alerts on
 wishlist_style = instant //digest or instant
 wishlist_alert_type = 0 //0 both, 1 email, 2, text
 wishlist_alert_time = 9 //2PM pass 14, 9AM pass 9
