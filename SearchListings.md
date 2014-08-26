@@ -139,7 +139,7 @@ http://www.westsiderentals.com/api/getMapLightFull.cfc?wsdl
 	<cfinvokeargument name="petsList" value="0">
 	<cfinvokeargument name="furnList" value="0">
 	<cfinvokeargument name="memberID" value="6133724">
-	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 
 <h1>Raw Data</h1>
@@ -153,7 +153,7 @@ http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm
 ```sh
 
 <cfinvoke method="getAreaSearchLight" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getAreaSearchLightFull.cfc?wsdl" refreshwsdl="yes">
-	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="secretShake" value="secretShake">
 	<cfinvokeargument name="areaIds" value="65,87">
 	<cfinvokeargument name="priceLow" value="0">
 	<cfinvokeargument name="priceHigh" value="3000">
