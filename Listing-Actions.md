@@ -34,7 +34,7 @@ Success
 ###Mark Listing Deleted
 API: http://www.westsiderentals.com/api/markDeleted.cfc?wsdl  
 Method: markDeleted  
-Deletes the listing
+Deletes the listing  
 •shouldn't be used in production, internal use only
 
 + request
