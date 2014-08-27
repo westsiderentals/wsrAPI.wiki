@@ -1,4 +1,5 @@
 ##Signup new member
+method - signup
 http://www.westsiderentals.com/api/newMember.cfc?wsdl  
 Here is the working example of signup page on desktop site: 
 https://www.westsiderentals.com/secure/signup_fb.cfm
