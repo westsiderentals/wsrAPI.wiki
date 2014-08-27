@@ -50,12 +50,15 @@ https://www.westsiderentals.com/secure/signup_fb.cfm
 ```
 The Test Values 
 
-http://www.westsiderentals.com/api/TESTsignupMember.cfm
-#Check if username is taken
-API: http://www.westsiderentals.com/api/checkUsername.cfc?wsdl
+http://www.westsiderentals.com/api/TESTsignupMember.cfm  
 
 ##error responses
 https://github.com/gregjlee/wsrAPI/wiki/Error-Responses  
+
+
+#Check if username is taken
+API: http://www.westsiderentals.com/api/checkUsername.cfc?wsdl
+
 
 Method: checkUsername
 ###Parameters
