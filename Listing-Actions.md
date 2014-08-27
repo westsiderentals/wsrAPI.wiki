@@ -2,6 +2,7 @@
 ###Mark Listing Available
 API: http://www.westsiderentals.com/api/markAvailable.cfc?wsdl  
 Method: markAvailable
+•Does NOT put the listing into the available/live category, instead marks the listing as still available so wsr doesn't have to call the landlord about the status of the listing
 
 + request
 ```sh
