@@ -55,11 +55,7 @@ http://www.westsiderentals.com/api/TESTsignupMember.cfm
 API: http://www.westsiderentals.com/api/checkUsername.cfc?wsdl
 
 ##error responses
-
-
-
-
-
+https://github.com/gregjlee/wsrAPI/wiki/Error-Responses  
 
 Method: checkUsername
 ###Parameters
