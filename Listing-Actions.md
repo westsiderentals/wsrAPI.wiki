@@ -18,8 +18,8 @@ Success
 
 ###Mark Listing Rented
 API: http://www.westsiderentals.com/api/markRented.cfc?wsdl  
-Method: markRented
-
+Method: markRented  
+Takes the listing down, putting it into the rented category
 + request
 ```sh
 "listing_id" =1375714
@@ -33,7 +33,9 @@ Success
 
 ###Mark Listing Deleted
 API: http://www.westsiderentals.com/api/markDeleted.cfc?wsdl  
-Method: markDeleted
+Method: markDeleted  
+Deletes the listing
+•shouldn't be used in production, internal use only
 
 + request
 ```sh
@@ -48,7 +50,8 @@ Success
 
 ###Mark Listing Live
 API: http://www.westsiderentals.com/api/markLive.cfc?wsdl  
-Method: markLive
+Method: markLive  
+Posts the listing into the live/available category
 
 + request
 ```sh
@@ -63,7 +66,8 @@ Success
 
 ###Mark Listing Saved
 API: http://www.westsiderentals.com/api/markSaved.cfc?wsdl  
-Method: markSaved
+Method: markSaved  
+Puts the listing into the saved/scheduled category
 
 + request
 ```sh
