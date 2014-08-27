@@ -19,7 +19,7 @@
   * [Get Views]
   * [Price Compare]
 * [Messages]
-* Model  
+* Lookup Table  
   * [Bathroom Types]
   * [Bedroom Types]
   * [Extension Types]
