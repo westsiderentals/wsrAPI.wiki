@@ -54,6 +54,12 @@ http://www.westsiderentals.com/api/TESTsignupMember.cfm
 #Check if username is taken
 API: http://www.westsiderentals.com/api/checkUsername.cfc?wsdl
 
+##error responses
+
+
+
+
+
 
 Method: checkUsername
 ###Parameters
