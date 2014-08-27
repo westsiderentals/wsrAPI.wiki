@@ -19,6 +19,7 @@
   * [Get Views]
   * [Price Compare]
 * [Messages]
+* [Error Codes]
 * Lookup Table  
   * [Bathroom Types]
   * [Bedroom Types]
@@ -41,7 +42,7 @@
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
 [Get Views]:https://github.com/gregjlee/wsrAPI/wiki/Get-Views
 [Price Compare]:https://github.com/gregjlee/wsrAPI/wiki/Price-Compare
-
+[Error Codes]:https://github.com/gregjlee/wsrAPI/wiki/Error-Responses
 [Home]:https://github.com/gregjlee/wsrAPI/wiki/Home
 [Listing]:https://github.com/gregjlee/wsrAPI/wiki/Listing
 [Member]:https://github.com/gregjlee/wsrAPI/wiki/Member
