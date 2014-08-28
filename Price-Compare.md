@@ -1,16 +1,21 @@
-* method="priceCompare" 
-* webservice="http://www.westsiderentals.com/api/priceComps.cfc?
+#Price Compare
 
-*    name="listing_id" value="1128290"
-*    name="secretShake" value=
+API: http://www.westsiderentals.com/api/priceCompare.cfc?wsdl  
+Method: priceCompare  
 
++ request
+```sh
+"listing_id" =1375714
+"secretShake" ="secretshake"
+```
 
-
-* <success>
-											<NumberofListings>16</NumberofListings>
-* <PriceRange>,100.00 - ,400.00</PriceRange>				
-											<MeanPrice>,785.81</MeanPrice>	
-											<MedianPrice>,825.00</MedianPrice>	
-* <SuggestedPrice>,650.00 - ,050.00</SuggestedPrice>	
-* </success>
-									
++ response
+```sh
+<success> 
+    <NumberofListings>16</NumberofListings>
+    <PriceRange>$1,050.00 - $2,350.00</PriceRange>
+    <MeanPrice>$1,688.94</MeanPrice>
+    <MedianPrice>$1,795.00</MedianPrice>
+    <SuggestedPrice>$1,700.00 - $2,100.00</SuggestedPrice>
+</success>
+```  									
