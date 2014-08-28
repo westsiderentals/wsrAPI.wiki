@@ -1,7 +1,7 @@
 #Price Compare
 
 API: http://www.westsiderentals.com/api/priceComps.cfc?wsdl  
-Method: priceComps 
+Method: priceCompare 
 
 + request
 ```sh
