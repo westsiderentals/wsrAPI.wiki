@@ -13,7 +13,7 @@ The *count* parameter is used to determine which bedrooms types to pass.
 The user selects "4 bedrooms or more"  
 the bedroom types with a count of 4 or more should be passed 
 ```sh
-bedTypeList = 4,5,6,7
+bedTypeList = 4,5,6,7,16,17
 ```  
 ###Count 0 Example  
 : the user selects "Studio or more"  
