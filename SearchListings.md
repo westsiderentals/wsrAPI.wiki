@@ -171,3 +171,38 @@ http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm
 <cfdump var="#rawXMLoutput#">
 ```
 
+##Full Search w/Pagination
+reqList is the argument where u want to pass the list of our amenities separated by comma. Possible amenities options are: 
+
+accessible,elevator,balcony,fireplace,hookups,laundry,wdinunit,pool,aircond,central_air,central_heat,hardwood,dishwasher,refrigerator,microwave,parking,spa,patio,stove,yard,garage
+									   
+
+Member area search with amenities and pagination
+-------------------------------------------------------------------
+
+Test page: 
+http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
+
+```sh
+<cfinvoke method="getMemberAreaSearch" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getMemberAreaSearch.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="areaIds" value="65,87">
+	<cfinvokeargument name="priceLow" value="0">
+	<cfinvokeargument name="priceHigh" value="3000">
+	<cfinvokeargument name="propTypeList" value="12">
+	<cfinvokeargument name="leaseTypeList" value="0">
+	<cfinvokeargument name="bedTypeList" value="4,6,7,16,5,3,2,17">
+	<cfinvokeargument name="bathTypeList" value="0">
+	<cfinvokeargument name="petsList" value="0">
+	<cfinvokeargument name="furnList" value="0">
+	<cfinvokeargument name="reqList" value="elevator,balcony">
+	<cfinvokeargument name="memberID" value="6133724">
+	<cfinvokeargument name="startRow" value="1">
+	<cfinvokeargument name="endRow" value="10">
+</cfinvoke>
+
+<h1>Raw Data</h1>
+
+<cfdump var="#rawXMLoutput#">
+```
+
