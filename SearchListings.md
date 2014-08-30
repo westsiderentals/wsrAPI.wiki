@@ -172,30 +172,7 @@ http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm
 ```
 
 ##Full Member area search with amenities and pagination
-reqList is the argument where u want to pass the list of our amenities separated by comma. Possible amenities options are: 
-```sh
-accessible,
-elevator,
-balcony,
-fireplace,
-hookups,
-laundry,
-wdinunit,
-pool,
-aircond,
-central_air,
-central_heat,
-hardwood,
-dishwasher,
-refrigerator,
-microwave,
-parking,
-spa,
-patio,
-stove,
-yard,
-garage
-```								   
+reqList is the argument where u want to pass the list of our amenities separated by comma. 
 Test page: 
 http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 
@@ -221,4 +198,30 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 
 <cfdump var="#rawXMLoutput#">
 ```
+
+Possible amenities options are: 
+```sh
+accessible,
+elevator,
+balcony,
+fireplace,
+hookups,
+laundry,
+wdinunit,
+pool,
+aircond,
+central_air,
+central_heat,
+hardwood,
+dishwasher,
+refrigerator,
+microwave,
+parking,
+spa,
+patio,
+stove,
+yard,
+garage
+```								   
+
 
