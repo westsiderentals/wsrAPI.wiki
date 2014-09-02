@@ -1,4 +1,4 @@
-##getAreaId
+##getAreaID
 API:
 http://www.westsiderentals.com/api/getAreaID.cfc?wsdl
 
