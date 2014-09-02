@@ -1,5 +1,6 @@
 * [Home]
 * [Listing]
+  * [Get Area Id]
 * [Search Listings]
   * [Saved Searches]
   * [Listing Alerts]
@@ -77,3 +78,4 @@
 [Register Landlord]:https://github.com/gregjlee/wsrAPI/wiki/Register-Landlord
 [Exclude Listing]:https://github.com/gregjlee/wsrAPI/wiki/Exclude-Listing
 [Signup Member]:https://github.com/gregjlee/wsrAPI/wiki/Signup-new-member
+[Get Area Id]:https://github.com/gregjlee/wsrAPI/wiki/Get-Area-Id
