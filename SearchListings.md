@@ -240,6 +240,11 @@ garage
 		</LISTING> 
 	</LISTINGS> 
 </RESULTS>
-```						   
+```	
+
+•empty response
+```sh
+<error> No Records </error>
+```					   
 
 
