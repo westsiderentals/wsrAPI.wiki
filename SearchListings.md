@@ -193,11 +193,9 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <cfinvokeargument name="pageNum" value="1">
 <cfinvokeargument name="pageSize" value="20">
 <cfinvokeargument name="sortOrder" value="list_date DESC">
-</cfinvoke></cfinvoke>
+</cfinvoke>
 
 <h1>Raw Data</h1>
-
-<cfdump var="#rawXMLoutput#">
 ```
 
 Possible amenities options are: 
