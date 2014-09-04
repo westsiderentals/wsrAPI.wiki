@@ -178,7 +178,7 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 
 ```sh
 <cfinvoke method="getMemberAreaSearch" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getMemberAreaSearch.cfc?wsdl" refreshwsdl="yes">
-<cfinvokeargument name="secretShake" value="Master08!">
+<cfinvokeargument name="secretShake" value="secretshake">
 <cfinvokeargument name="areaIds" value="65,87">
 <cfinvokeargument name="priceLow" value="0">
 <cfinvokeargument name="priceHigh" value="3000">
@@ -192,7 +192,7 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <cfinvokeargument name="memberID" value="6133724">
 <cfinvokeargument name="pageNum" value="1">
 <cfinvokeargument name="pageSize" value="20">
-<cfinvokeargument name="sortOrder" value="list_date DESC">
+<cfinvokeargument name="sortOrder" value="list_date DESC"> (list_date/price_from DESC/ASC)
 </cfinvoke>
 
 <h1>Raw Data</h1>
