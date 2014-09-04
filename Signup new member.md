@@ -46,6 +46,7 @@ https://www.westsiderentals.com/secure/signup_fb.cfm
     "contract_bedrooms = 5",
     "contract_furnished = 1",
     "contract_maxrent = 500"
+    "secretShake = secret"
 ```
 ```sh
 "member_id" value="0"   // used for renewing a member later
