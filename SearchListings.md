@@ -173,6 +173,7 @@ http://www.westsiderentals.com/api/testgetAreaSearchLight.cfm
 
 ##Full Member area search with amenities and pagination
 reqList is the argument where u want to pass the list of our amenities separated by comma. 
+http://www.westsiderentals.com/api/getMemberAreaSearch.cfc?wsdl
 Test page: 
 http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 
