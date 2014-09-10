@@ -199,7 +199,7 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <h1>Raw Data</h1>
 ```
 
-Possible amenities options are: 
+Possible amenities options (reqList) are: 
 ```sh
 accessible,
 elevator,
