@@ -120,7 +120,7 @@ http://www.westsiderentals.com/api/markAsRead.cfc?wsdl
 +method: markAsRead
 + Request
 ```sh
-message_id = 123456
+message_id = "123456"
 secretShake = secretShake
 ```
 
