@@ -113,3 +113,22 @@ If you want other message IDs to test here are some more:
     <cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 ```
+
+#Mark Message Read
+http://www.westsiderentals.com/api/markAsRead.cfc?wsdl
+method: markAsRead
+Test Page to call the API
+www.westsiderentals.com/api/testMarkAsRead.cfm
+
+```sh
+<cfsetting requesttimeout="3600">
+
+<cfinvoke method="markAsRead" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/markAsRead.cfc?wsdl" refreshwsdl="yes">
+    <cfinvokeargument name="message_id" value="2151864">
+    <cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+
+<h1>Raw Data</h1>
+
+<cfdump var="#rawXMLoutput#">
+```
