@@ -117,7 +117,12 @@ If you want other message IDs to test here are some more:
 #Mark Message Read
 http://www.westsiderentals.com/api/markAsRead.cfc?wsdl
 
-method: markAsRead
++method: markAsRead
++ Request
+```sh
+message_id = 123456
+secretShake = secretShake
+```
 
 Test Page to call the API
 www.westsiderentals.com/api/testMarkAsRead.cfm
