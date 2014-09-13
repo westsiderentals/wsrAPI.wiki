@@ -116,7 +116,9 @@ If you want other message IDs to test here are some more:
 
 #Mark Message Read
 http://www.westsiderentals.com/api/markAsRead.cfc?wsdl
+
 method: markAsRead
+
 Test Page to call the API
 www.westsiderentals.com/api/testMarkAsRead.cfm
 
