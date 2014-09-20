@@ -168,9 +168,8 @@ secretShake = secretShake
 
 + Response
 ```sh
-(
-    {
-    FILEPATH = "http://www.westsiderentals.com/photos/landlords/photos/201004/04032010105130_014.JPG";
-    }
-)
+<photos>				
+	<photoUrl>http://static.westsiderentals.com/photos/landlords/photos/201408/600/08062014154909_27Out.9andoutside013edited.JPG</photoUrl>
+	<photoUrl>http://static.westsiderentals.com/photos/landlords/photos/201408/600/08062014154936_27Out.9andoutside004edited.JPG</photoUrl>
+</photos>
 ```
