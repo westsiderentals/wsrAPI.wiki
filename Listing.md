@@ -155,3 +155,22 @@ secretShake = secretShake
     }
 )
 ```
+
+## Listing Large Photos [getLargePhotos.cfc]
+Get the photo urls for a listing
+### getLargePhotos method 
++ bug - returns wrong base url, switch "www.westsiderentals.com/" with "static.westsiderentals.com/"
++ Request 
+```sh
+listing_id =233445
+secretShake = secretShake
+```
+
++ Response
+```sh
+(
+    {
+    FILEPATH = "http://www.westsiderentals.com/photos/landlords/photos/201004/04032010105130_014.JPG";
+    }
+)
+```
