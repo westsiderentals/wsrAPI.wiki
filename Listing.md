@@ -157,9 +157,8 @@ secretShake = secretShake
 ```
 
 ## Listing Large Photos [getLargePhotos.cfc]
-Get the photo urls for a listing
+Get the larger /600 photo urls if they're available, if not it returns the regular sized url
 ### getLargePhotos method 
-+ bug - returns wrong base url, switch "www.westsiderentals.com/" with "static.westsiderentals.com/"
 + Request 
 ```sh
 listing_id =233445
