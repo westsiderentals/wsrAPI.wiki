@@ -199,7 +199,7 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <h1>Raw Data</h1>
 ```
 
-* possible [Amenities]
+* possible [Amenities] for reqlist
 
 
 *response
