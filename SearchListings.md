@@ -225,30 +225,6 @@ stove	 | Stove
 yard	 | Yard
 garage	 | Garage
 
-```sh
-accessible,
-elevator,
-balcony,
-fireplace,
-hookups,
-laundry,
-wdinunit,
-pool,
-aircond,
-central_air,
-central_heat,
-hardwood,
-dishwasher,
-refrigerator,
-microwave,
-parking,
-spa,
-patio,
-stove,
-yard,
-garage
-```		
-
 *response
 ```sh
 <RESULTS> 
