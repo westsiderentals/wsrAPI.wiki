@@ -199,6 +199,8 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <h1>Raw Data</h1>
 ```
 
+* possible [Amenities]
+
 
 *response
 ```sh
@@ -224,3 +226,4 @@ http://www.westsiderentals.com/api/testGetMemberAreaSearch.cfm
 <error> No Records </error>
 ```					   
 
+[Amenities]:https://github.com/gregjlee/wsrAPI/wiki/Amenities
