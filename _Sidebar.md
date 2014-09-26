@@ -38,6 +38,7 @@
   * [Regions]
   * [Areas]
   * [Offices]
+  * [Amenities]
 * [StyleSheet]
 
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
@@ -79,3 +80,4 @@
 [Exclude Listing]:https://github.com/gregjlee/wsrAPI/wiki/Exclude-Listing
 [Signup Member]:https://github.com/gregjlee/wsrAPI/wiki/Signup-new-member
 [Get Area Id]:https://github.com/gregjlee/wsrAPI/wiki/Get-Area-Id
+[Amenities]:https://github.com/gregjlee/wsrAPI/wiki/Amenities
