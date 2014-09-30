@@ -2,7 +2,7 @@ Possible amenities options (reqList) are:
 ##Amenity Options
 Param Name | name
 -----------|-------
-accessible	 | Wheelchair Accessible
+1|accessible	 | Wheelchair Accessible
 elevator	 | Elevator
 balcony	 | Balcony
 fireplace	 | Fireplace
