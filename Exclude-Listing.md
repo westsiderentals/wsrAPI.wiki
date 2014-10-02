@@ -55,7 +55,7 @@ success
 
 
 # Get Excluded Listings
-http://westsiderentals.com/api/getExcludedListings.cfc?wsdl  
+http://www.westsiderentals.com/api/getExcludedListings.cfc?wsdl  
 get all excluded listings
 
 + Request 
@@ -63,7 +63,7 @@ get all excluded listings
 Completed, see below
 
 Sample Page
-http://westsiderentals.com/api/testExcludedListings.cfm
+http://www.westsiderentals.com/api/testExcludedListings.cfm
 
 Test content on the page
 <cfsetting requesttimeout="3600">
