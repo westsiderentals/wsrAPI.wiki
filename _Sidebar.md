@@ -19,6 +19,7 @@
   * [Enhance Listing]
   * [Get Views]
   * [Price Compare]
+  * [Compliance Package]
 * [Messages]
 * [Error Codes]
 * Lookup Table  
@@ -81,3 +82,4 @@
 [Signup Member]:https://github.com/gregjlee/wsrAPI/wiki/Signup-new-member
 [Get Area Id]:https://github.com/gregjlee/wsrAPI/wiki/Get-Area-Id
 [Amenities]:https://github.com/gregjlee/wsrAPI/wiki/Amenities
+[Compliance Package]:https://github.com/gregjlee/wsrAPI/wiki/Compliance-Package
