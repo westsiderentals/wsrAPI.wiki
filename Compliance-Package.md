@@ -30,3 +30,26 @@
 This bad boy surrounded by that soapxml crap.
 {"regID":"5998"}
 ```
+
+
+###uploadComplianceDocs Request
++ http://www.westsiderentals.com/api/uploadComplianceDocs.cfc?wsdl
+```sh
+<cfinvoke method="uploadComplianceDocs" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/uploadComplianceDocs.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="regID" value="123">
+	<cfinvokeargument name="license" value="xyz.pdf">
+	<cfinvokeargument name="rentalCopy" value="xyz.pdf">
+	<cfinvokeargument name="taxReturn" value="xyz.pdf">
+	<cfinvokeargument name="phoneBill" value="xyz.pdf">
+	<cfinvokeargument name="propertyProof" value="xyz.pdf">
+	<cfinvokeargument name="property" value="xyz.pdf">
+	<cfinvokeargument name="propertyTax" value="xyz.pdf">
+	<cfinvokeargument name="secretShake" value="Master08!">
+</cfinvoke>
+```
+###uploadComplianceDocs Response
+
++ Full XML response  
+```sh
+Don't know the response yet, but I will soon.
+```
