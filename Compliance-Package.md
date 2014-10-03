@@ -1,6 +1,6 @@
 ###getCompliance Request
 + http://www.westsiderentals.com/api/getCompliance.cfc?wsdl
-```sh
+```xml
 <cfinvoke method="getComliance" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/getCompliance.cfc?wsdl" refreshwsdl="yes">
 	<cfinvokeargument name="landlord_id" value="1131450">
 	<cfinvokeargument name="landlordName" value="William Noa">
@@ -26,7 +26,7 @@
 ###getCompliance Response
 
 + Full XML response  
-```sh
+```xml
 This bad boy surrounded by that soapxml crap.
 {"regID":"5998"}
 ```
@@ -34,7 +34,7 @@ This bad boy surrounded by that soapxml crap.
 
 ###uploadComplianceDocs Request
 + http://www.westsiderentals.com/api/uploadComplianceDocs.cfc?wsdl
-```sh
+```xml
 <cfinvoke method="uploadComplianceDocs" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/uploadComplianceDocs.cfc?wsdl" refreshwsdl="yes">
 	<cfinvokeargument name="regID" value="123">
 	<cfinvokeargument name="license" value="xyz.pdf">
@@ -50,6 +50,6 @@ This bad boy surrounded by that soapxml crap.
 ###uploadComplianceDocs Response
 
 + Full XML response  
-```sh
+```xml
 Don't know the response yet, but I will soon.
 ```
