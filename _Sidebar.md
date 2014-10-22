@@ -20,6 +20,7 @@
   * [Get Views]
   * [Price Compare]
   * [Compliance Package]
+  * [Upgrade Membership]
 * [Messages]
 * [Error Codes]
 * Lookup Table  
@@ -83,3 +84,4 @@
 [Get Area Id]:https://github.com/gregjlee/wsrAPI/wiki/Get-Area-Id
 [Amenities]:https://github.com/gregjlee/wsrAPI/wiki/Amenities
 [Compliance Package]:https://github.com/gregjlee/wsrAPI/wiki/Compliance-Package
+[Upgrade Membership]:https://github.com/gregjlee/wsrAPI/wiki/Upgrade-Landlord
