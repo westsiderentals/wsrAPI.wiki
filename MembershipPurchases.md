@@ -29,6 +29,7 @@ Credit Card Failed
 ##Extend Membership [setExtendMembership.cfc]
 Extend the member's service
 ### extendMembership method
++ Test page - http://awsdev.westsiderentals.com/api/testExtendMembership.cfm
 + Secret Shake - Add as first parameter
 + Request 
 ```sh
