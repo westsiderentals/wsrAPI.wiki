@@ -56,8 +56,8 @@ Don't know the response yet, but I will soon.
 
 ###checkCompliance Request
 
-+ API: http://www.westsiderentals.com/api/checkCompliance.cfc?wsdl
-+ Test Page: http://www.westsiderentals.com/api/checkCompliance.cfm
++ <b>API:</b> http://www.westsiderentals.com/api/checkCompliance.cfc?wsdl
++ <b>Test Page:</b> http://www.westsiderentals.com/api/checkCompliance.cfm
 ```xml
 <cfinvoke method="checkCompliance" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/checkCompliance.cfc?wsdl" refreshwsdl="yes">
 	<cfinvokeargument name="secretShake" value="Master08!">
