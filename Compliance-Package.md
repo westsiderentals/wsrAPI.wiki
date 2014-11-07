@@ -53,3 +53,25 @@ This bad boy surrounded by that soapxml crap.
 ```xml
 Don't know the response yet, but I will soon.
 ```
+
+###checkCompliance Request
+
++ http://www.westsiderentals.com/api/checkCompliance.cfc?wsdl
+```xml
+<cfinvoke method="checkCompliance" returnvariable="rawXMLoutput" webservice="http://www.westsiderentals.com/api/checkCompliance.cfc?wsdl" refreshwsdl="yes">
+	<cfinvokeargument name="secretShake" value="Master08!">
+	<cfinvokeargument name="landlordID" value="2">
+</cfinvoke>
+```
+
+###checkCompliance Response
+
++ Not Compliant
+```xml
+<success> <description>Landlord is NOT COMPLIANT</description> </success>
+```
+
++ Compliant
+```xml
+<success> <description>Landlord is COMPLIANT</description> </success>
+```
