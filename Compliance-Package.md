@@ -26,8 +26,7 @@
 ###getCompliance Response
 
 + Full XML response  
-```xml
-This bad boy surrounded by that soapxml crap.
+```json
 {"regID":"5998"}
 ```
 
