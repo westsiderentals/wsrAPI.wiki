@@ -20,6 +20,7 @@
   * [Get Views]
   * [Price Compare]
   * [Compliance Package]
+  * [Credit Check]
   * [Upgrade Membership]
 * [Messages]
 * [Error Codes]
@@ -85,3 +86,4 @@
 [Amenities]:https://github.com/gregjlee/wsrAPI/wiki/Amenities
 [Compliance Package]:https://github.com/gregjlee/wsrAPI/wiki/Compliance-Package
 [Upgrade Membership]:https://github.com/gregjlee/wsrAPI/wiki/Upgrade-Landlord
+[Credit Check]:https://github.com/gregjlee/wsrAPI/wiki/Credit-Check
