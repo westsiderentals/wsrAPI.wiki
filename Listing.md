@@ -121,7 +121,7 @@ YARD = false;
 ZIPCODE = 90403;
 ```
 
-## get listingID with textID
+## get listingID with textID --- deprecated
 ```sh
 WSDL
 http://www.westsiderentals.com/api/getListingID.cfc?Wsdl
@@ -136,6 +136,16 @@ http://www.westsiderentals.com/api/testTextID.cfm
 	<cfinvokeargument name="secretShake" value="secretShake">
 </cfinvoke>
 ```  
+
+## Check Landlord App [checkLandlordApp.cfc]
+Check if a landlord wants to take online rental application or not
+### checkLandlordApp method
++ NO - the landlord doesn't mind online rental app
++ YES - the landlord mind online rental app
+```sh
+listing_id =233445
+secretShake = secretShake
+```
 
 ## Listing Photos [getPhotos.cfc]
 Get the photo urls for a listing
