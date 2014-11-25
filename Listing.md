@@ -140,8 +140,8 @@ http://www.westsiderentals.com/api/testTextID.cfm
 ## Check Landlord App [checkLandlordApp.cfc]
 Check if a landlord wants to take online rental application or not
 ### checkLandlordApp method
-+ NO - the landlord doesn't mind online rental app
-+ YES - the landlord mind online rental app
++ false(NO) - the landlord doesn't mind online rental app
++ true(YES) - the landlord mind online rental app
 ```sh
 listing_id =233445
 secretShake = secretShake
