@@ -23,6 +23,20 @@ Test content on the page
 success
 ```
 
++ Full Request Exclude Listing
+```sh
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://api" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <soap:Body>
+      <excludeListing>
+         <listing_id>1151572</listing_id>
+         <member_id>5076712</member_id>
+         <secretShake>secretShake</secretShake>
+      </excludeListing>
+   </soap:Body>
+</soap:Envelope>
+```
+
 
 #Clear Excluded Listing  
 http://www.westsiderentals.com/api/clearExcludedListing.cfc?wsdl  
@@ -52,6 +66,19 @@ Test content on the page
 success
 ```
 
++ Full Request Clear Listing
+```sh
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://api" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <soap:Body>
+      <clearExcludeListing>
+         <listing_id>1151572</listing_id>
+         <member_id>5076712</member_id>
+         <secretShake>secretShake</secretShake>
+      </clearExcludeListing>
+   </soap:Body>
+</soap:Envelope>
+```
 
 
 # Get Excluded Listings
