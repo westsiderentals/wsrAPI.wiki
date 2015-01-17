@@ -19,6 +19,10 @@ send feedback
 </soap:Envelope>
 ```
 
++ Response 
+```sh
+success
+```
 
 #New feature requests  
 http://www.westsiderentals.com/api/setFeature.cfc?wsdl  
@@ -37,4 +41,9 @@ send new feature requests
       </setFeature>
    </soap:Body>
 </soap:Envelope>
+```
+
++ Response 
+```sh
+success
 ```
