@@ -43,6 +43,7 @@
   * [Offices]
   * [Amenities]
 * [StyleSheet]
+* [Feedback]
 
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
 [Get Views]:https://github.com/gregjlee/wsrAPI/wiki/Get-Views
@@ -87,3 +88,4 @@
 [Compliance Package]:https://github.com/gregjlee/wsrAPI/wiki/Compliance-Package
 [Upgrade Membership]:https://github.com/gregjlee/wsrAPI/wiki/Upgrade-Landlord
 [Credit Check]:https://github.com/gregjlee/wsrAPI/wiki/Credit-Check
+[Feedback]:https://github.com/westsiderentals/wsrAPI/wiki/Feedback
