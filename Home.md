@@ -2,7 +2,7 @@
 BaseURL: http://www.westsiderentals.com/api/  
 **Secret Shake - Add as the last parameter unless noted**
 #API Call Example
-An example of using the API with the map search call (getMapLight.cfc).  Although most calls have the secret Shake as the last parameter, GetMap requires it to be put first.
+An example of using the API with the map search call (getMapLightFull.cfc).  Although most calls have the secret Shake as the last parameter, GetMap requires it to be put first.
 In this section, the full XML request and response will be shown.  **Normally, the requests and responses will be shown without the xml tags**
 ###Map Search Request
 + Full XML request
@@ -21,6 +21,7 @@ In this section, the full XML request and response will be shown.  **Normally, t
                 <bathTypeList>0</bathTypeList>
                 <petsList>0</petsList>
                 <furnList>0</furnList>
+                <memberID>0</memberID>
             </getMap>
     </soap:Body>
 </soap:Envelope>
