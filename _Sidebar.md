@@ -44,6 +44,7 @@
   * [Amenities]
 * [StyleSheet]
 * [Feedback]
+* [Forgot Password]
 
 [Enhance Listing]:https://github.com/gregjlee/wsrAPI/wiki/Enhance-Listing
 [Get Views]:https://github.com/gregjlee/wsrAPI/wiki/Get-Views
@@ -89,3 +90,4 @@
 [Upgrade Membership]:https://github.com/gregjlee/wsrAPI/wiki/Upgrade-Landlord
 [Credit Check]:https://github.com/gregjlee/wsrAPI/wiki/Credit-Check
 [Feedback]:https://github.com/westsiderentals/wsrAPI/wiki/Feedback
+[Forgot Password]:https://github.com/westsiderentals/wsrAPI/wiki/Forgot-password
