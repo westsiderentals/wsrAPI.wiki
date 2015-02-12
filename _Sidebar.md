@@ -90,4 +90,4 @@
 [Upgrade Membership]:https://github.com/gregjlee/wsrAPI/wiki/Upgrade-Landlord
 [Credit Check]:https://github.com/gregjlee/wsrAPI/wiki/Credit-Check
 [Feedback]:https://github.com/westsiderentals/wsrAPI/wiki/Feedback
-[Forgot Password]:https://github.com/westsiderentals/wsrAPI/wiki/Forgot-password
+[Forgot Password]:https://github.com/westsiderentals/wsrAPI/wiki/Forgot-&-Update-password
