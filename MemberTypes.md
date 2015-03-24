@@ -19,7 +19,7 @@ member_type_id | name | visible | listOrder | price
 ##Old Types
 member_type_id | name | visible | listOrder | price
 ---------------|------|---------|-----------|------
-1 | Full Membership | 1 | 3 | 60
+1 | Full Membership | 1 | 1 | 60
 6 | Dual Membership | 1 | 2 | 70
 901 | Gold Membership | 1 | 3 | 350
 1146 | New Membership? | 1 | 4 | 50?
