@@ -34,7 +34,7 @@ extension_type_id | name | price | visible | listOrder
 ------------------|------|-------|---------|----------
 3 | 60 Day Membership w Discount Renewal | 78.56 | 1 | 1
 9 | 60 Day Membership Renewal | 84.99 | 1 | 1
-7 | 60 Dual Membership W Discount Renewal | 107.13 | 1 | 2
+7 | 60 Dual Membership w Discount Renewal | 107.13 | 1 | 2
 11 | 60 Dual Membership Renewal | 119.99 | 1 | 2
 15 | 90 Day Single Membership Renewal w Discount | 107.13 | 1 | 2
 19 | 90 Day Single Membership Renewal | 119.99 | 1 | 2
