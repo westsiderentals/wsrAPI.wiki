@@ -13,7 +13,7 @@ extension_type_id | name | price | visible | listOrder
 2 | One Week Extension | 24.99 | 0 | 2
 3 | 60 Day Membership Renewal | 54.99 | 1 | 1
 5 | 60-day Renewal | 64.99 | 0 | 1
-7 | Dual Membership Renewal | 64.99 | 1 | 2
+7 | Dual Membership Renewal | 74.99 | 1 | 2
 8 | Gold Membership Renewal | 290 | 1 | 3
 9 | 60 Day Membership Renewal | 60 | 1 | 1
 11 | Dual Membership Renewal | 80 | 1 | 2
