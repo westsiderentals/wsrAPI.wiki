@@ -182,3 +182,18 @@ secretShake = secretShake
 	<photoUrl>http://static.westsiderentals.com/photos/landlords/photos/201408/600/08062014154936_27Out.9andoutside004edited.JPG</photoUrl>
 </photos>
 ```
+
+## Register member's viewed listings [setViewing.cfc]
++ Request 
+```sh
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://api" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <soap:Body>
+      <setViewing>
+         <listing_id>12345</listing_id>
+         <member_id>98765</member_id>
+        <secretShake>secretShake</secretShake>
+      </setViewing>
+   </soap:Body>
+</soap:Envelope>
+```
