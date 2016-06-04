@@ -7,6 +7,17 @@
 * listOrder - the order the site displays the option  
 
 ##Types
+
+## Extension/Renewal as of 05/27/16
+extension_type_id | name | price | visible | listOrder
+------------------|------|-------|---------|----------
+43 | Single Membership - 1 Month | 49.99 | 1 | 1
+44 | Single Membership - 2 Months | 59.99 | 1 | 2
+45 | Single Membership - 3 Months | 69.99| 1 | 3
+46 | Dual Membership - 1 Month | 69.99 | 1 | 1
+47 | Dual Membership - 2 Months | 79.99 | 1 | 2
+48 | Dual Membership - 3 Months | 89.99| 1 | 3
+
 extension_type_id | name | price | visible | listOrder
 ------------------|------|-------|---------|----------
 1 | One Day Extension | 7.99 | 0 | 1
