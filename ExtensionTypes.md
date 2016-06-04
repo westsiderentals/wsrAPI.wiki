@@ -18,6 +18,8 @@ extension_type_id | name | price | visible | listOrder
 47 | Dual Membership - 2 Months | 79.99 | 1 | 2
 48 | Dual Membership - 3 Months | 89.99| 1 | 3
 
+## Legacy Extension/Renewal
+
 extension_type_id | name | price | visible | listOrder
 ------------------|------|-------|---------|----------
 1 | One Day Extension | 7.99 | 0 | 1
