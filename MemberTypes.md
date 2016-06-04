@@ -6,6 +6,17 @@
 * listOrder - the order the site displays the option  
 
 ##Types
+
+##New Types as of 05/25/16
+member_type_id | name | visible | listOrder | price
+---------------|------|---------|-----------|------
+1323 | Single Membership - 1 Month | 1 | 1 | 49.99
+1319 | Single Membership - 2 Months | 1 | 2 | 59.99
+1318 | Single Membership - 3 Months | 1 | 3 | 69.99
+1320 | Dual Membership - 1 Month | 1 | 1 | 69.99
+1317 | Dual Membership - 2 Months | 1 | 2 | 79.99
+1316 | Dual Membership - 3 Months | 1 | 3 | 89.99
+
 ##New Types
 member_type_id | name | visible | listOrder | price
 ---------------|------|---------|-----------|------
